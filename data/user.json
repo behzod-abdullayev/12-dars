@@ -1,0 +1,26 @@
+[
+    {
+        "id": "dea00794-3d8a-4070-9543-8299e1231451",
+        "username": "behzod",
+        "email": "behzod@gmail.com",
+        "password": "$2b$12$zRtfqz8QDcAAPuv4cUKBIeWIbnE9HMBEwA88ZuCmo7q3BcSdZB.e."
+    },
+    {
+        "id": "2224212a-7ad5-4450-b26a-bd266ca8f598",
+        "username": "abdullayev",
+        "email": "abdullayev@gmail.com",
+        "password": "$2b$12$b9KaV16J1zLItDPc6curKOVEr5ij8wl5cRZ0dSeKewdlJZHWoX8CW"
+    },
+    {
+        "id": "54240c96-b86d-457b-8c4c-d7b69903afea",
+        "username": "shahzod",
+        "email": "shahzod@gmail.com",
+        "password": "$2b$12$q9WXFBJromc3yF78VIKdXOEpNPH7FroQU8WyceI/TTFnZGaUW7Lru"
+    },
+    {
+        "id": "052aaf45-7800-478a-ba86-e4983be18b34",
+        "username": "ali",
+        "email": "ali@gamil.com",
+        "password": "$2b$12$KrB6SmhgNVvaWADtg4lppephaiNYnvzn7SW/wSaylBZZT8EpZhTKG"
+    }
+]
