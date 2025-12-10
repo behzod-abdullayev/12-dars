@@ -47,6 +47,8 @@ const addData = async (req, res) => {
       id: v4(),
       routine,
       deadline,
+      checked: false,
+      ownerId: req.user.id
     });
 
     write_file("todolist.json", todolist);
@@ -90,6 +92,36 @@ const updateData = async (req, res) => {
   }
 };
 
+//checked
+const checkData = (req, res) => {
+  try {
+    const { id } = req.params;
+    const todolist = read_file("todolist.json");
+
+    const found = todolist.find((item) => item.id === id);
+
+    if (!found) {
+      return res.status(404).json({
+        message: "todolist not found",
+      });
+    }
+    todolist.forEach((item) => {
+      if (item.id === id) {
+        item.checked = true;
+      }
+    });
+    write_file("todolist.json", todolist);
+    res.status(200).json({
+      message: "checked",
+    });
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
+
 //delete
 
 const deleteData = async (req, res) => {
@@ -125,5 +157,6 @@ module.exports = {
     getOneData,
     addData,
     updateData,
+    checkData,
     deleteData
 }

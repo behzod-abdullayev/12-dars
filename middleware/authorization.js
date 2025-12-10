@@ -30,17 +30,18 @@ const authorization2 = (req, res, next) => {
 
   const todos = read_file("todolist.json");
 
-  const todo = todos.find((item) => item.id === id);
+  const todo = todos.find(item => item.id == id);
 
   if (!todo) {
     return res.status(404).json({ message: "todo not found" });
   }
 
   if (todo.ownerId !== req.user.id) {
-    return res.status(403).json({ message: " access denied" });
+    return res.status(403).json({ message: "access denied" });
   }
 
   next();
-};  
+};
+
 
 module.exports = { authorization, authorization2 };
